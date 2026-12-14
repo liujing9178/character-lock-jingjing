@@ -1,3 +1,9 @@
+[![make.fun bounty](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/liujing9178/character-lock-jingjing/rank.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/liujing9178/character-lock-jingjing/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+
+Entry for the [Lock the Character, Lock the Look](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976) bounty on make.fun.
+
 # Lock the Character, Lock the Look — Jingjing Identity Lock System
 
 A reproducible character-consistency system for AI image/video generation, built around one original character: **Jingjing**, a whale-maid girl. The system keeps her face, hair, ears, outfit, colors and tail stable across scenes, poses, expressions, shot sizes and lighting.
